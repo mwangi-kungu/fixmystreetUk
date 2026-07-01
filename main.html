@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete site</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+
+</head>
+<body id="body">
+    <section class="line-wrapper">
+
+    </section>
+
+    <!--Navigation topbar-->
+    <div id="topbar">
+        <div class="fixmystreet-logo">
+            <img src="fix_street.png" alt="fixmystreet logo">
+        </div>
+        <div class="inquest">
+            <button class="btops">
+                <a href="sign-up.html">SIGN UP</a>
+            </button>
+            <button class="btops">
+                <a href="login.html">LOGIN</a>
+            </button>
+            <button class="btops">ALL REPORTS</button>
+            <button class="btops">LOCAL ALERTS</button>
+            <button class="btops">HELP</button>
+        </div>
+        <div>
+            <p class="Cymraeg" style="color: aliceblue;">Cymraeg</p>
+        </div>
+    </div>
+
+
+    <!--Reporting section-->
+
+    <div id="container">
+        <h1 class="heading-main">Report, View or Discuss local problems</h1>
+        <h4 class="what-to-report">(like graffite, fly tipping, broken paving slabs or street lightings)</h4>
+        <div class="report-form-wrapper">
+            <form action="report.php" method="get" name="postcodeForm" id="postcodeForm" class="postcode-form-js-geolocate">
+                <label for="pc" class="instructions">Enter nearby UK postcode or street name and area:</label>
+                <p class="form-hint">e.g. B2 4QA or Tib St, Manchester</p>
+
+                <!--Location of incident's Address-->
+
+                <div class="citizen-input">
+                    <input type="text" name="pc" id="Location-of-incident" size="40" maxlength="500" 
+                    required aria-describedby="pc-hint" aria-label="add a postcode or address
+                    Alternatively, there is a geolocate button at the end of this form ">
+                    <input type="submit" id="sub" value="GO">
+                </div>
+                <!--Live Location-->
+                <a href="x.com">
+                        <button class="my-location">
+                            <i class="fa-solid fa-location-arrow fa-beat fa-lg" style="color: rgb(9, 10, 10);"></i>
+                            Use my current Location
+                        </button>
+                    </a>
+            </form>
+
+            <!-- Image Proof of Incident -->
+
+            <div class="image-wrapper">
+                <form  action="report.php">
+                    <label for="image-proof" class="image-proof-label-wrapper">
+                        <span style="background-color: antiquewhite; border: 0cm; padding: 2px; color: black;font-weight: bold;">NEW</span> or Start a report with a photo.
+                    </label> <br><br>
+                    <input type="file" name="pic" multiple  id="image-p" value="Browse or drag files here to upload">
+                    <input type="submit" name="pic" id="image-proof" value="SUBMIT">
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Recent reported incidents dashboard-->
+    <div id="report-wrapper">
+        <div class="guidance-wrapper">
+            <h3 style="font-weight:normal; font-size: 25px;margin-bottom: 2px;">How to report a problem</h3>
+            <ol class="reporting" style="line-height: 3em;" type="1" >
+                <li>Enter a nearby UK postcode, or street name and area</li>
+                <li>Locate the problem on a map of the area</li>
+                <li>Enter details of the problem</li>
+                <li>We send it to the council on your behalf</li>
+            </ol>
+            <hr>
+
+            <!--Live stats section-->
+            <section>
+                <div class="front-stat">
+                    <div class="past-week-incidents">
+                        <big class="stats">26,765</big> <br>
+                        report in past week
+                    </div>
+                    <div class="fixed-incidents">
+                        <big class="stats">74,300</big><br>
+                        fixed in past month
+                    </div>
+                    <div class="updates-on-reports">
+                        <big class="stats">14,722,521</big><br>
+                        updates on reports
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!--modify to use data from citizens in realtime-->
+
+        <div id="recent-reports-wrapper">  <!--TO CONTINUE FROM HERE-->
+            <h5 style="font-size: 25px; font-weight: lighter; margin-bottom: 2px;">Recently reported problems</h5>
+            <section>
+                <ul style="line-height: 2em;" >
+                    <li>Pinned <br> <i>20:45 today, last updated 20:46 today</i></li>
+                    <li>Blocked driveway <br><i>20:44 today</i></li>
+                    <li>The whole of Victoria Avenue <br><i>20:43 today, last updated 20:43 today</i></li>
+                    <li>Massive pothole caused by broken out concrete edging <br><i>20:41 today, last updated 20:41 today</i></li>
+                    <li>Car parked outside Compass House <br><i> 20:40 today</i></li>
+                </ul>
+            </section>
+        </div>
+
+    </div>
+
+    <!--Applicants guide-->
+
+    <div id="application-guide-wrapper">
+        <div class="citizens-guide">
+            <h5>For citizens</h5>
+            <p>Need to report a problem in your local <br>area? Learn all about FixMyStreet, how it <br> works and what happens to your report <br> once you've made it.</p>
+            <button class="more-info-wrapper">Learn more</button>
+        </div>
+
+        <div class="councils-guide">
+            <h5>For councils</h5>
+            <p>Find the answers to some of our most <br> frequently asked questions about how <br> FixMyStreet works for councils and <br> discover your options for intergrating <br> with the service.</p>
+            <button class="more-info-wrapper">Learn More</button>
+        </div>
+
+        <div class="developers-guide">
+            <h5>For developers</h5>
+            <p>FixMyStreet's code is open source. if you'd <br> like to contribute to it. or create a version <br> of the site in your country, find everything <br> you need at fixmystreet.org</p>
+            <button class="more-info-wrapper">Learn More </button>
+        </div>
+    </div>
+    <section class="line-wrapper"></section>
+
+    <!--Additional useful information-->
+
+    <div id="footer">
+        <div class="footer-container">
+            <div>
+                <h2 style="color: aliceblue; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">FixMyStreet</h2>
+                <p>Mapping and reporting street problems to the <br> councils responsible for fixing them-anywhere <br>in the UK.</p>
+                <div class="appstores-buttons-wrapper">
+                    <i class="fa-brands fa-app-store fa-xl" style="color: rgb(245, 245, 248);"></i>
+                    <i class="fa-brands fa-google-play fa-xl" style="color: rgb(116, 192, 252);"></i>
+                </div>
+            </div>
+        </div>
+        <div class="helpful-links-wrapper">
+            <ul>
+                <span style="color:rgba(198, 199, 199, 0.658);"><li>Report a <br>problem</li></span>
+                <li>Your reports</li>
+                <li>All reports</li>
+                <li>Local alerts</li>
+                <li>Help</li>
+            </ul>
+        </div>
+        <div class="helpful-links-wrapper">
+            <ul>
+                <li>FixMyStreet Pro</li>
+                <li>Promotional <br>material</li>
+                <li>Press</li>
+                <li>Contact</li>
+                <li>Privacy</li>
+            </ul>
+        </div>
+        <div class="cause-wrapper">
+            <p>We are a charity- 
+                <br> donate today to 
+                <br>invest in safer, more 
+                <br>accessible communities
+            </p>
+            <button class="donate-button">Donate now &#128155; </button>
+        </div>
+
+    </div>
+    
+    <!--Acknowledgement section-->
+    <section>
+        <hr class="col-sp">
+    </section>
+
+    <section id="ending-wrapper">
+        <div>
+            <p><span style="color: rgba(198, 199, 199, 0.658);">Built By</span><br>
+            <img src="images/mysociety.png" alt=" mysociety.org logo" 
+             style="width: 130px;height: 40px; padding-top: 20px;"
+            ></p>
+        </div>
+        <div>
+            <img src="images/fxp.png" alt="plat"
+             style=
+             "height: 50px;
+              padding-top: 50px;
+              width: 250px;"
+            >
+        </div>
+        <div>
+            <p style="color: rgba(198, 199, 199, 0.658); line-height: 1.5em;"> 
+                <span> 
+                    Society Works
+                </span> is a limited company (05798215).It <br>
+                is a trading subsidiary of 
+                <span> 
+                    Mysociety
+                </span> is a registered <br>
+                charity in England and Wales (1076346).
+            </p>
+        </div>
+        <div class="socials-wrapper">
+            <i class="fa-brands fa-github fa-xl" style="color: hsl(205, 51%, 97%);"></i>
+            <i class="fa-brands fa-twitter fa-xl" style="color: rgb(116, 192, 252); padding-left: 10px;"></i>
+            <i class="fa-brands fa-facebook fa-xl" style="color: rgb(116, 192, 252); padding-left: 10px ;"></i>
+        </div>
+    </section>
+    
+</body>
+</html>
